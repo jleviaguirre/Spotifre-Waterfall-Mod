@@ -1,0 +1,14 @@
+Label,Type,Category,Value
+YearEnd 2024,total,Country A,400
+YearEnd 2024,total,Country B,650
+Change 1,change,Default,-150
+Change 2,change,Default,200
+Subtotal 1,total,Country A,380
+Subtotal 1,total,Country B,720
+Change 3,change,Default,-150
+Subtotal 2,total,Country A,380
+Subtotal 2,total,Country B,580
+Change 4,change,Default,300
+Change 5,change,Default,-120
+YearEnd 2025,total,Country A,350
+YearEnd 2025,total,Country B,810

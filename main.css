@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; */
+}
+
+#mod-container {
+    white-space: pre;
+}
+
+
+#chart-container {
+    width: 95%;
+    max-width: 1200px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+/* Styling for the chart SVG elements */
+.axis path,
+.axis line {
+    fill: none;
+    stroke: #d1d5db;
+    shape-rendering: crispEdges;
+}
+
+.axis text {
+    font-size: 12px;
+    fill: #4b5563;
+}
+
+.bar-label,
+.total-label,
+.change-label {
+    font-size: 12px;
+    font-weight: 500;
+    text-anchor: middle;
+}
+
+.total-label {
+    font-weight: bold;
+    fill: #111827;
+}
+
+.bar-label {
+    fill: #ffffff;
+}
+
+.change-label.positive {
+    fill: #166534;
+    /* Darker Green */
+}
+
+.change-label.negative {
+    fill: #991b1b;
+    /* Darker Red */
+}
+
+.connector-line {
+    stroke: #9ca3af;
+    stroke-width: 1.5;
+    stroke-dasharray: 4 4;
+}
+
+.diff-arrow-line {
+    stroke: #6b7280;
+    stroke-width: 2;
+}
+
+.diff-arrow-text {
+    font-size: 14px;
+    font-weight: bold;
+    fill: #374151;
+    text-anchor: middle;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.legend-color-box {
+    width: 15px;
+    height: 15px;
+    margin-right: 8px;
+    border-radius: 3px;
+}
+
+.legend-text {
+    font-size: 14px;
+    fill: #374151;
+}
